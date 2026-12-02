@@ -7,6 +7,12 @@
 ![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 </div>
+## Screenshots
+
+![promo-library-chaos](assets/promo-library-chaos.png)
+
+![promo-shell-goblin](assets/promo-shell-goblin.png)
+
 
 ---
 
