@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Muse-NotebookLM, please cite it as below."
+type: software
+title: Muse-NotebookLM
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "muse-nlm - a dependency-free Python CLI that turns a NotebookLM link into readable plain text, using only the standard library. No browser, no third-party packages."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Muse-NotebookLM"
+url: "https://museaibot.github.io/Muse-NotebookLM/"
+license: MIT
+keywords:
+  - cli
+  - muse-ai
+  - notebooklm
+  - python
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
